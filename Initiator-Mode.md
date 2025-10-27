@@ -105,3 +105,5 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Seagate ST-296N
 * Seagate ST-32151N
 * Seagate ST-3283N
+* SyQuest EZ1345S Removable platter harddrive 135MB
+* Toshiba MK2326FB 340MB 2.5" SCSI (40 pin, 2mm) harddrive
